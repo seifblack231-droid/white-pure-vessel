@@ -24,7 +24,7 @@ The easiest way is the zip in [Releases](../../releases) - it already contains t
 | --- | --- |
 | `Knight.png` | the Knight |
 | `Cloak.png` | cloak |
-| `Quirrel_Knight_Pure_Vessel_Cloak.png` | cloak, Pure Vessel variant |
+| `Quirrel.png` | Quirrel |
 | `Hornet.png` | Hornet |
 | `Birthplace.png` | Birthplace scene sprite |
 | `DreamArrival.png` | dream arrival |
@@ -37,4 +37,4 @@ The easiest way is the zip in [Releases](../../releases) - it already contains t
 
 ## Credit
 
-Skin by Saif Stark. Hollow Knight is by Team Cherry.
+Skin by Saif Stark. Hollow Knight by Team Cherry.
