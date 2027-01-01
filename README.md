@@ -21,11 +21,12 @@ The easiest way is the zip in [Releases](../../releases): it already contains th
 ## What is in this repository
 
 - `pure vessel white cape/` - the complete skin folder, ready to copy into `Skins/`. 85 files: 81 PNG textures plus the skin config.
-- The main character and effect textures are also at the root of the repository, if you only want a single file.
 - `preview.png` - the picture above.
 - `metadata.json` - skin info used by skin listings.
 
-## Files
+## Files in the skin folder
+
+Paths below are inside `pure vessel white cape/`.
 
 | File | What it is |
 | --- | --- |
@@ -41,7 +42,7 @@ The easiest way is the zip in [Releases](../../releases): it already contains th
 | `Wings.png` | wings |
 | `Dab.png` | dab pose |
 
-Inside the skin folder there is more: `HUD.png`, `Wraiths.png`, `VoidSpells.png`, `VS.png`, `Unn.png`, `Baldur.png`, the full `Charms/` set (Charm_0 to Charm_40), `Inventory/` icons, `SaveHud/`, a `Swap/` folder for enemy swaps, and the config files `skin-config.json`, `skin-settings.json`, `id.txt` and `Swap/replace.txt`.
+There is more in there too: `HUD.png`, `Wraiths.png`, `VoidSpells.png`, `VS.png`, `Unn.png`, `Baldur.png`, the full `Charms/` set (Charm_0 to Charm_40), `Inventory/` icons, `SaveHud/`, a `Swap/` folder for enemy swaps, and the config files `skin-config.json`, `skin-settings.json`, `id.txt` and `Swap/replace.txt`.
 
 ## Credit
 
